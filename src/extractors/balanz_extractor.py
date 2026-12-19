@@ -70,7 +70,7 @@ class BalanzExtractor(BaseExtractor):
             if cash_ars > 0:
                 holdings.append({
                     "ticker": "ARS-BALANZ",
-                    "description": "Liquidez en Pesos Balanz Capital (Cta 299946)",
+                    "description": "Liquidez en Pesos Balanz Capital",
                     "asset_class": "Dinero a la vista",
                     "institution": "Balanz Capital",
                     "quantity": cash_ars,

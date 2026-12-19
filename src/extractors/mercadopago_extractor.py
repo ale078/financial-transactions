@@ -35,7 +35,7 @@ class MercadoPagoExtractor(BaseExtractor):
         rendimientos_2025 = 0.0
         cvu = ""
         cuit = ""
-        owner = "ALEJANDRO JOSE ROMAGNOLI"
+        owner = "xxx"
 
         with pdfplumber.open(self.file_path) as pdf:
             full_text = "\n".join([page.extract_text() or "" for page in pdf.pages])
@@ -76,7 +76,7 @@ class MercadoPagoExtractor(BaseExtractor):
         balances.append({
             "institution": "Mercado Pago",
             "account_type": "Dinero Disponible (Remunerado)",
-            "account_number": cvu or "0000003100061672740443",
+            "account_number": cvu or "0000",
             "currency": "ARS",
             "balance": total_available_ars,
             "balance_ars": total_available_ars,

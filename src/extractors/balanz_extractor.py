@@ -61,7 +61,7 @@ class BalanzExtractor(BaseExtractor):
             balances.append({
                 "institution": "Balanz Capital",
                 "account_type": "Cuenta Comitente Pesos",
-                "account_number": "299946",
+                "account_number": "No disponible",
                 "currency": "ARS",
                 "balance": cash_ars,
                 "balance_ars": cash_ars,
@@ -85,7 +85,7 @@ class BalanzExtractor(BaseExtractor):
                 balances.append({
                     "institution": "Balanz Capital",
                     "account_type": "Cuenta Comitente USD MEP",
-                    "account_number": "299946",
+                    "account_number": "NO diponible",
                     "currency": "USD",
                     "balance": cash_usd,
                     "balance_ars": usd_val_ars,
@@ -108,7 +108,7 @@ class BalanzExtractor(BaseExtractor):
                 balances.append({
                     "institution": "Balanz Capital",
                     "account_type": "Cuenta Comitente USD Cable",
-                    "account_number": "299946",
+                    "account_number": "No disponible",
                     "currency": "USD Cable",
                     "balance": cash_cable,
                     "balance_ars": cable_val_ars,
@@ -172,13 +172,13 @@ class BalanzExtractor(BaseExtractor):
                                 "unit_price": price,
                                 "total_value_ars": val_ars,
                                 "total_value_usd": round(val_ars / fx_mep, 2) if fx_mep else 0.0,
-                                "account_id": "299946"
+                                "account_id": "None"
                             })
 
         return {
             "institution": "Balanz Capital",
-            "owner": "ROMAGNOLI ALEJANDRO JOSE",
-            "account_number": "299946",
+            "owner": "Titular",
+            "account_number": "No disponible",
             "total_portfolio_ars": total_portfolio_ars,
             "fx_mep": fx_mep,
             "fx_ccl": fx_ccl,

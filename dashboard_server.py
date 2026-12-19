@@ -53,7 +53,7 @@ class DashboardRequestHandler(http.server.BaseHTTPRequestHandler):
             if excel_path.exists():
                 self.send_response(200)
                 self.send_header("Content-Type", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
-                self.send_header("Content-Disposition", 'attachment; filename="Patrimonio_Consolidado_Alejandro.xlsx"')
+                self.send_header("Content-Disposition", 'attachment; filename="Patrimonio_Consolidado_XXX.xlsx"')
                 self.send_header("Content-Length", str(excel_path.stat().st_size))
                 self.end_headers()
                 with open(excel_path, "rb") as f:

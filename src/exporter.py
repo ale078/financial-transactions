@@ -15,7 +15,7 @@ class ExcelExporter:
         self.output_dir = Path(output_dir)
         self.output_dir.mkdir(parents=True, exist_ok=True)
 
-    def export(self, portfolio: ConsolidatedPortfolio, filename: str = "Patrimonio_Consolidado_Alejandro.xlsx") -> Path:
+    def export(self, portfolio: ConsolidatedPortfolio, filename: str = "Patrimonio_Consolidado_xxx.xlsx") -> Path:
         out_file = self.output_dir / filename
         wb = openpyxl.Workbook()
         # Remove default sheet

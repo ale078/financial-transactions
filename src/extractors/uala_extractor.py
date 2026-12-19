@@ -116,7 +116,7 @@ class UalaExtractor(BaseExtractor):
                                 "currency": "USD" if asset_class == "Dinero a la vista" else "ARS",
                                 "unit_price": price,
                                 "total_value_ars": val_ars,
-                                "account_id": "226629310"
+                                "account_id": "None"
                             })
 
             # 2. Extract Transactions across pages 2-8
@@ -190,7 +190,7 @@ class UalaExtractor(BaseExtractor):
             balances.append({
                 "institution": "Ualá Inversiones",
                 "account_type": "Cuenta Comitente",
-                "account_number": "number9",
+                "account_number": "NO disponible",
                 "currency": "ARS",
                 "balance": total_portfolio_ars,
                 "balance_ars": total_portfolio_ars,
@@ -199,8 +199,8 @@ class UalaExtractor(BaseExtractor):
 
         return {
             "institution": "Ualá Inversiones",
-            "owner": "JON ",
-            "account_number": "number9",
+            "owner": "Titular ",
+            "account_number": "No disponible",
             "balances": balances,
             "holdings": holdings,
             "transactions": transactions,
@@ -217,8 +217,8 @@ class UalaExtractor(BaseExtractor):
         # Returns metadata acknowledging Caja de Valores custody verification
         return {
             "institution": "Caja de Valores",
-            "owner": "JON",
-            "account_number": "number9",
+            "owner": "Titular",
+            "account_number": "No disponible",
             "depositante": "0161 - UALA INVERSIONES S.A.U",
             "balances": [],
             "holdings": holdings,

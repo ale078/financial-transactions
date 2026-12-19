@@ -43,7 +43,7 @@ class GaliciaExtractor(BaseExtractor):
         balances.append({
             "institution": "Banco Galicia",
             "account_type": "Caja de Ahorro",
-            "account_number": "4001716-7 664-3",
+            "account_number": "123",
             "currency": "ARS",
             "balance": caja_ahorro_ars,
             "balance_ars": caja_ahorro_ars,
@@ -52,7 +52,7 @@ class GaliciaExtractor(BaseExtractor):
         balances.append({
             "institution": "Banco Galicia",
             "account_type": "Cuenta Corriente",
-            "account_number": "0000959-5 664-6",
+            "account_number": "1234",
             "currency": "ARS",
             "balance": cta_cte_ars,
             "balance_ars": cta_cte_ars,
@@ -61,7 +61,7 @@ class GaliciaExtractor(BaseExtractor):
         balances.append({
             "institution": "Banco Galicia",
             "account_type": "Caja de Ahorro Dólares",
-            "account_number": "4001247-5 664-9",
+            "account_number": "1234",
             "currency": "USD",
             "balance": caja_ahorro_usd,
             "balance_ars": caja_ahorro_usd,
@@ -72,26 +72,26 @@ class GaliciaExtractor(BaseExtractor):
         if caja_ahorro_ars > 0:
             holdings.append({
                 "ticker": "ARS-GALICIA-CA",
-                "description": "Caja de Ahorro en Pesos Banco Galicia (4001716-7)",
+                "description": "Caja de Ahorro en Pesos Banco Galicia (40)",
                 "asset_class": "Dinero a la vista",
                 "institution": "Banco Galicia",
                 "quantity": caja_ahorro_ars,
                 "currency": "ARS",
                 "unit_price": 1.0,
                 "total_value_ars": caja_ahorro_ars,
-                "account_id": "4001716-7"
+                "account_id": "4"
             })
         if cta_cte_ars > 0:
             holdings.append({
                 "ticker": "ARS-GALICIA-CC",
-                "description": "Cuenta Corriente en Pesos Banco Galicia (0000959-5)",
+                "description": "Cuenta Corriente en Pesos Banco Galicia (0)",
                 "asset_class": "Dinero a la vista",
                 "institution": "Banco Galicia",
                 "quantity": cta_cte_ars,
                 "currency": "ARS",
                 "unit_price": 1.0,
                 "total_value_ars": cta_cte_ars,
-                "account_id": "0000959-5"
+                "account_id": "0"
             })
 
         # 2. Plazos Fijos Vigentes (Rows 47-51)
@@ -153,7 +153,7 @@ class GaliciaExtractor(BaseExtractor):
                 "currency": "ARS",
                 "unit_price": fci_precio,
                 "total_value_ars": fci_monto,
-                "extra_info": {"fund": fci_name, "account": "2810874"}
+                "extra_info": {"fund": fci_name, "account": "2}
             })
 
         # 4. Resultados Anuales Plazos Fijos (Rows 236-272)
@@ -207,8 +207,8 @@ class GaliciaExtractor(BaseExtractor):
 
         return {
             "institution": "Banco Galicia",
-            "owner": "ALEJANDRO JOSE ROMAGNOLI",
-            "cuit": "20266293101",
+            "owner": "xxx",
+            "cuit": "2",
             "balances": balances,
             "holdings": holdings,
             "transactions": transactions,
